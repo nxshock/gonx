@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/nxshock/go-uno v0.0.34
-	github.com/nxshock/simplelog v0.0.20
+	github.com/nxshock/simplelog v0.0.21
 )
 
 require (
